@@ -65,7 +65,7 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.4 }}
                 className="text-lg md:text-2xl text-accent-cyan/80 font-medium mb-5"
               >
-                Senior Software Engineer
+                AI Foundry &amp; Innovation Engineer at Gen
               </motion.p>
 
               <motion.p
@@ -74,9 +74,8 @@ export default function Hero() {
                 transition={{ duration: 0.6, delay: 0.5 }}
                 className="text-base md:text-lg text-text-secondary max-w-lg mx-auto lg:mx-0 mb-8 leading-relaxed"
               >
-                Building scalable backend systems, VPN infrastructure, and
-                AI-driven solutions serving millions of users globally.
-                Currently at Gen Digital (Norton, Avast, Avira, LifeLock).
+                I build agent harnesses, payment systems and VPN infrastructure.
+                {' '}<a href="https://charanbandi.dev/" className="text-accent-cyan hover:underline">Try my interactive portfolio at charanbandi.dev ↗</a>
               </motion.p>
 
               <motion.div

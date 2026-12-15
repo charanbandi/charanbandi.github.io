@@ -10,23 +10,38 @@ export interface ExperienceItem {
 export const experiences: ExperienceItem[] = [
   {
     company: 'Gen Digital',
-    title: 'Senior Software Engineer',
-    duration: 'May 2023 — Present',
+    title: 'AI Foundry & Innovation Engineer',
+    duration: 'June 2026 — Present',
     location: 'Mountain View, California',
     description: [
-      'Led architectural design and mentoring within the VPN team, driving technical redesigns of IPsec/IKEv2 tunnel management, VPN gateway configuration (StrongSwan/Libreswan), and routing algorithm optimization for Freemium/Premium user segregation.',
-      'Integrated backend systems across Norton, Avast, Avira, and SurfEasy VPN platforms, managing 5,000+ servers across 100+ global locations serving millions of users.',
-      'Architected and deployed scalable backend services using Python/Go on AWS and Azure, building critical cloud security features including dynamic VPN server provisioning and automated failover systems.',
-      'Led migration of all Linux VPN servers from AMD64 to ARM64 architecture, delivering $168K in annual savings. Orchestrated infrastructure provider migrations, reducing costs by $15K/year, improving VPN connection speeds by 7%, and lowering server error rates by 37%.',
-      'Built AI-driven systems for production support and problem management, including automated incident triage (Goalie) and root-cause analysis tooling that reduced mean-time-to-resolution.',
-      'Internal AI hackathon finalist for architecting a Private VPN layer for LLM interactions, enabling automatic PII/PCI detection and filtering at the network edge.',
-      'Supported the Gen Payments team managing over $5 billion in yearly e-commerce revenue by designing Java/Spring Boot integrations with external Payment Service Providers.',
+      'Co-led engineering delivery of Genie.ai from design through production. Co-owned six components spanning the model layer, agent harness, browser and account connections, and client integrations.',
+      'Tuned tool calls, approval handoffs, session persistence and recovery. Built probes to check that protection actually ran after reconnection.',
+      'Designed backend contracts for web, mobile and browser extensions, and adapted shared gateway and notification services for independent client releases.',
     ],
-    technologies: [
-      'Python', 'Go', 'Java', 'Spring Boot', 'AWS', 'Azure', 'Terraform',
-      'Terragrunt', 'Kubernetes', 'Docker', 'IPsec/IKEv2', 'StrongSwan',
-      'Ruby on Rails', 'PostgreSQL', 'Redis', 'CI/CD',
+    technologies: ['Agent harnesses', 'LLMs', 'MCP', 'Python', 'AWS Lambda', 'Amazon EKS', 'REST APIs'],
+  },
+  {
+    company: 'Gen Digital',
+    title: 'Senior Software Engineer, Payments & eCommerce',
+    duration: 'June 2025 — June 2026',
+    location: 'Mountain View, California',
+    description: [
+      'Led payment service provider integrations on a subscription platform supporting over $5B in annual e-commerce revenue across Norton, Avast, AVG and LifeLock.',
+      'Designed dynamic renewal routing that retained Chase after a prior success when eligible and supported controlled fallback.',
+      'Built automatic card update flows and reconciled orders, payments, settlements and refunds in Oracle.',
     ],
+    technologies: ['Java 17', 'Spring Boot', 'REST', 'SOAP', 'Oracle SQL', 'PL/SQL'],
+  },
+  {
+    company: 'Gen Digital',
+    title: 'Senior Software Engineer, VPN Infrastructure',
+    duration: 'May 2023 — June 2025',
+    location: 'Mountain View, California',
+    description: [
+      'Led IPsec/IKEv2 gateway and tunnel orchestration, certificate lifecycle and failover across 5,000+ VPN servers in more than 100 locations.',
+      'Led a Linux fleet migration to ARM64 that saved $168K per year. A separate provider migration saved $15K annually, improved connection speeds 7% and reduced server errors 37%.',
+    ],
+    technologies: ['Linux', 'ARM64', 'IPsec/IKEv2', 'StrongSwan', 'Python', 'Go', 'Terraform'],
   },
   {
     company: 'NortonLifeLock',

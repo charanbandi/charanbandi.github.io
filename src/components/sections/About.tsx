@@ -28,9 +28,9 @@ export default function About() {
         <div className="grid lg:grid-cols-5 gap-12 lg:gap-14">
           <div className="lg:col-span-3 space-y-5">
             {[
-              "I'm a Senior Software Engineer at Gen Digital with 5+ years of experience designing and building scalable backend systems, cloud infrastructure, and security platforms that serve millions of users worldwide.",
-              "I currently lead backend architecture for consumer VPN products spanning 5,000+ servers across 100+ locations, working with IPsec/IKEv2 tunnel management, VPN gateway orchestration, and certificate lifecycle management across AWS and Azure. I also build Java/Spring Boot applications for Gen's e-commerce and payments platform, supporting over $5 billion in annual revenue across all Gen brands.",
-              "On the AI side, I've built AI-driven production support systems for automated incident triage and reached the finals of an internal AI hackathon for designing a Private VPN layer with automatic PII/PCI detection for LLM interactions.",
+              "I'm an AI Foundry & Innovation Engineer at Gen. I work across the model layer, agent harness, connections and client APIs. I co-led the engineering delivery of Genie.ai from design to production.",
+              "Before Foundry, I spent a year building payment provider integrations, dynamic renewal routing and automatic card updates for a platform supporting over $5B in annual e-commerce revenue.",
+              "I previously led VPN gateway and tunnel design across 5,000+ servers in 100+ locations. I also built incident triage tools and worked on a privacy layer for LLM interactions that reached the finals of an internal hackathon.",
               "Before industry, I earned my Master's in Computer Science from George Mason University, where I published 2 peer-reviewed IEEE papers on IoT hardware vulnerability analysis using NLP and machine learning.",
             ].map((text, i) => (
               <motion.p
@@ -62,9 +62,9 @@ export default function About() {
               </div>
               <ul className="space-y-3">
                 {[
-                  'VPN Infrastructure at Global Scale',
+                  'Agent Harnesses, LLMs & Tool Integrations',
                   'Cloud-Native Backend Architecture',
-                  'AI-Driven Operations & Automation',
+                  'VPN Infrastructure & Failover',
                   'Payments & E-Commerce Systems',
                   'Security-First System Design',
                 ].map((item) => (
@@ -86,6 +86,7 @@ export default function About() {
               <div className="space-y-3">
                 {[
                   { label: 'Download Resume', ...resume, icon: Download },
+                  { label: 'Interactive portfolio', href: 'https://charanbandi.dev/', icon: ExternalLink },
                   { label: 'LinkedIn', href: 'https://linkedin.com/in/charanbandi', icon: ExternalLink },
                   { label: 'GitHub', href: 'https://github.com/charanbandi', icon: ExternalLink },
                   { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=6qzhtkAAAAAJ', icon: ExternalLink },

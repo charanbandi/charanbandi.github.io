@@ -4,7 +4,7 @@ import { Github, Linkedin, ChevronDown, Download, Mail } from 'lucide-react'
 import BlurText from '../ui/BlurText'
 import ContactModal from '../ui/ContactModal'
 import { scrollToSection } from '../../utils/scroll'
-import { openToWork, targetingLabel } from '../../data/config'
+import { openToWork, resume, targetingLabel } from '../../data/config'
 
 const PixelScatter = lazy(() => import('../effects/PixelScatter'))
 
@@ -96,9 +96,8 @@ export default function Hero() {
                   View My Work
                 </button>
                 <a
-                  href="/resume/Charan_Bandi_Resume_Portfolio.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  {...resume}
+                  aria-label="Download resume (PDF)"
                   className="flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-medium text-sm
                     border border-border-subtle text-text-secondary
                     hover:border-text-muted hover:text-text-primary hover:bg-white/[0.03]

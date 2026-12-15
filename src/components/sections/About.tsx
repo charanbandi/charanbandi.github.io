@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { ExternalLink, Download } from 'lucide-react'
+import { resume } from '../../data/config'
 
 const EASE = [0.16, 1, 0.3, 1] as const
 import SectionHeading from '../ui/SectionHeading'
@@ -84,16 +85,15 @@ export default function About() {
               </div>
               <div className="space-y-3">
                 {[
-                  { label: 'Download Resume', href: '/resume/Charan_Bandi_Resume_Portfolio.pdf', icon: Download },
+                  { label: 'Download Resume', ...resume, icon: Download },
                   { label: 'LinkedIn', href: 'https://linkedin.com/in/charanbandi', icon: ExternalLink },
                   { label: 'GitHub', href: 'https://github.com/charanbandi', icon: ExternalLink },
                   { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=6qzhtkAAAAAJ', icon: ExternalLink },
-                ].map(({ label, href, icon: Icon }) => (
+                ].map(({ label, icon: Icon, ...link }) => (
                   <a
                     key={label}
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    {...link}
+                    {...('download' in link ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
                     className="flex items-center justify-between text-sm text-text-secondary
                       hover:text-text-primary transition-colors duration-200 group"
                   >

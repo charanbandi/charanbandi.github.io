@@ -4,6 +4,7 @@ import { Menu, X, Download, User, Code2, Briefcase, BookOpen, Layers, Mail, Grad
 import { scrollToSection } from '../../utils/scroll'
 import { scrollToTop } from '../../utils/lenisStore'
 import { useTheme } from '../../hooks/useTheme'
+import { resume } from '../../data/config'
 
 const sections = [
   { id: 'about',        label: 'About',        href: '#about',        Icon: User },
@@ -139,9 +140,8 @@ export default function Navbar() {
           {/* Right side: Resume (desktop) + theme toggle + Hamburger (mobile) */}
           <div className="flex items-center gap-2 flex-shrink-0">
             <a
-              href="/resume/Charan_Bandi_Resume_Portfolio.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              {...resume}
+              aria-label="Download resume (PDF)"
               className="hidden md:flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg
                 bg-white/[0.05] text-text-secondary border border-border-subtle
                 hover:text-text-primary hover:border-text-muted transition-all duration-200"
@@ -193,9 +193,7 @@ export default function Navbar() {
                 </button>
               ))}
               <a
-                href="/resume/Charan_Bandi_Resume_Portfolio.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
+                {...resume}
                 className="mt-2 flex items-center justify-center gap-2 px-4 py-3 text-sm font-medium rounded-lg
                   bg-white/[0.05] text-text-secondary border border-border-subtle"
               >

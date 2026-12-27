@@ -11,6 +11,12 @@ The three keys on the desk print postcards about my work, education and life out
 | Left or right | Change the current print |
 | Escape | Close a dialog or reset the machine |
 
+## GitHub Pages
+
+The homepage and portfolio routes forward visitors to [charanbandi.dev](https://charanbandi.dev/). The workflow publishes only the files in `pages/`, the résumé and the routes in `scripts/redirects.mjs`. Add `pages/example/index.html` to host a separate site at `/example/`. TaleSauce stays in its own repository.
+
+The full studio below remains available as a snapshot. Portfolio updates are deployed separately to Vercel.
+
 ## Development
 
 Use Node.js 24 and npm.
@@ -32,7 +38,7 @@ The browser suite uses Google Chrome and includes reduced motion, mobile layouts
 
 ## Publishing
 
-- A push to `main` runs the [Pages workflow](.github/workflows/deploy.yml). It builds static HTML with `npm run build:pages`, checks that the work pages exist and publishes `out/`. The legacy résumé URL is kept available.
+- A push to `main` runs the [Pages workflow](.github/workflows/deploy.yml) in a clean checkout. Both résumé URLs serve the file from `public/resume.pdf`.
 - Vercel runs the standard Next.js build with `npm run build`. The canonical site is [charanbandi.dev](https://charanbandi.dev/). Vercel Web Analytics loads on Vercel deployments only.
 - Keep the public résumé free of private contact information.
 

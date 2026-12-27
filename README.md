@@ -1,61 +1,43 @@
-# charanbandi.github.io
+# Charan Bandi
 
-Personal portfolio site. React + TypeScript + Tailwind CSS + Vite.
+[Portfolio](https://charanbandi.dev/) · [GitHub Pages](https://charanbandi.github.io/) · [Public résumé](https://charanbandi.github.io/resume.pdf)
 
-## First-time setup
+The three keys on the desk print postcards about my work, education and life outside engineering. Scroll to read, press the moon for the night shift or use the keyboard shortcuts.
 
-Make sure you have [Node.js](https://nodejs.org/) installed (v18+), then:
+| Key | Action |
+| --- | --- |
+| 1, 2, 3 | Cycle through Career, School and About Me |
+| 4 | Browse all twelve prints |
+| Left or right | Change the current print |
+| Escape | Close a dialog or reset the machine |
 
-```
-npm install
-```
+## Development
 
-That's it. This pulls in all the dependencies.
+Use Node.js 24 and npm.
 
-## Run locally
-
-```
+```sh
+npm ci
 npm run dev
 ```
 
-Opens at `http://localhost:5173`. Hot-reloads as you edit.
+Open [localhost](http://localhost:3000/). Story text lives in `lib/postcards.ts`, `lib/work.ts` and `components/Delivery.tsx`. The operator and machine are in `components/Operator.tsx` and `components/Machine.tsx`. The scroll curves and timeline are in `lib/journey.ts`.
 
-### Stop the server
-
-In the terminal where it's running, press **`Ctrl + C`**.
-
-If it got orphaned in the background (e.g. the terminal was closed) and port 5173 is still taken, free the port with:
-
-```
-lsof -ti:5173 | xargs kill
+```sh
+npm run typecheck
+npm test
+SITE=http://localhost:3000 npm run check:browser
 ```
 
-The same works for the production preview server (`npm run preview`), which uses port `4173`:
+The browser suite uses Google Chrome and includes reduced motion, mobile layouts, dark mode and accessibility checks.
 
-```
-lsof -ti:4173 | xargs kill
-```
+## Publishing
 
-## Deploy
+- A push to `main` runs the [Pages workflow](.github/workflows/deploy.yml). It builds static HTML with `npm run build:pages`, checks that the work pages exist and publishes `out/`. The legacy résumé URL is kept available.
+- Vercel runs the standard Next.js build with `npm run build`. The canonical site is [charanbandi.dev](https://charanbandi.dev/). Vercel Web Analytics loads on Vercel deployments only.
+- Keep the public résumé free of private contact information.
 
-Just push to `main`. GitHub Actions automatically builds and deploys the site.
+## Credits and decisions
 
-```
-git add .
-git commit -m "your message"
-git push
-```
+Charan Bandi supplied the portrait, résumé, background and the [TaleSauce](https://github.com/charanbandi/TaleSauce) project. Its illustrations and demo remain subject to the original project terms. The cabinet and twelve postcard illustrations were created with OpenAI Image Generation. The travel scenes are illustrations. The operator is an original articulated Three.js character. Instrument Sans is self-hosted under its SIL Open Font License.
 
-**One-time GitHub setup:** in your repo's Settings > Pages, change the Source from "Deploy from a branch" to **"GitHub Actions"**.
-
-## Just build (without deploying)
-
-```
-npm run build
-```
-
-Output goes to `dist/`. You can preview the production build locally with:
-
-```
-npm run preview
-```
+Marks identify places where Charan worked or studied. The [Gen](https://www.gendigital.com/media/vhaja1ps/logo.svg), [Norton](https://www.gendigital.com/media/1qrdyp4o/nortonlogo-dark.svg) and [LifeLock](https://www.gendigital.com/media/qxudkqal/lifelocklogo-horizontal-dark-2-color-web.svg) artwork comes from Gen. [Cyient](https://www.cyient.com/media_140a986afb53e17c7fd9e7058b3df2f3574dc4f47.png?width=800&format=webp) and [George Mason](https://www.gmu.edu/themes/custom/sf_mason_2024/logo.png) supply their own wordmarks. The [GITAM admissions crest](https://static.npfs.co/accounts/7250/config/favicon_1790849984.png) appears beside the university name.

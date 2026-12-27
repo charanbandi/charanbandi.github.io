@@ -1,4 +1,4 @@
-node_modules
+node_modules/
 dist
 .DS_Store
 *.local
@@ -6,3 +6,12 @@ cache
 .vite
 *.tsbuildinfo
 .superpowers
+.next/
+out/
+.vercel/
+.env*
+test-results/
+playwright-report/
+next-env.d.ts
+*.log
+.claude/settings.local.json

@@ -1,0 +1,61 @@
+/* A warm pool of light inside the acrylic hood, with a cooler rim
+   behind the cabinet. The original glass and keys remain visible. */
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --paper:#121a28;--sky:#172338;--ink:#f4f3ed;--line:#b6c6dd47;
+  --muted:#b9c8dd;--blue:#98c3ff;--wash:#18273c;
+  --room:radial-gradient(ellipse 61% 72% at 69% 55%,#294268 0%,transparent 76%),
+    radial-gradient(ellipse at 55% 100%,#223552,transparent 69%),linear-gradient(125deg,#0b1120,#10192a 64%,#0a101d);
+  --print-shadow:0 1px #ad794b,0 2px #c8a377,0 3px 3px #08090d87,0 9px 10px -6px #05071385,0 27px 39px -16px #0507119c
+}
+[data-theme=dark] .sun{display:block;color:#ffd38e}
+[data-theme=dark] .theme:before{background:#ffb14412;box-shadow:inset 0 0 0 1px #ffd18055,0 0 16px #ffd67c1a}
+[data-theme=dark] .theme:hover:before{background:#ffb14433}
+[data-theme=dark] .article{background:linear-gradient(#16253b,var(--paper) 58vw)}
+[data-theme=dark] .identity h1{color:#fffcf6}
+[data-theme=dark] :is(.hint,.fine){color:var(--muted)}
+[data-theme=dark] :is(.sound[aria-pressed=true],.sketch){color:var(--blue)}
+[data-theme=dark] .caret{background:var(--blue)}
+[data-theme=dark] .studio{background:transparent}
+[data-theme=dark] .studio:before{opacity:.12}
+[data-theme=dark] .studio:after{
+  content:'';position:absolute;pointer-events:none;inset:0;z-index:-1;opacity:.78;
+  background:radial-gradient(circle at 29% 12%,#ffdb9b 1px,transparent 1.55px),
+    radial-gradient(circle at 73% 44%,#dde5ffba 1px,transparent 1.3px),
+    radial-gradient(circle at 86% 76%,#9ad4ff99 .95px,transparent 1.5px),
+    radial-gradient(circle at 11% 44%,#fff7 .6px,transparent 1.25px);
+  background-size:411px 346px,303px 221px,266px 257px,175px 172px;
+  mask-image:linear-gradient(164deg,#000 10%,#0003 70%,transparent)
+}
+[data-theme=dark] .brand-gen img,[data-theme=dark] .employer :is(.brand-norton,.brand-mason,.brand-gitam) img{filter:brightness(0) invert(1)}
+[data-theme=dark] .brand-gitam{color:var(--ink)}
+[data-theme=dark] .chassis{filter:brightness(.74) saturate(.91) contrast(1.11) drop-shadow(-.12cqw -.22cqw .16cqw #b4d2fd99)}
+[data-theme=dark] .shadow{filter:brightness(.14) blur(1.5cqw);opacity:.91}
+[data-theme=dark] .contact{filter:brightness(.4) blur(1cqw)}
+[data-theme=dark] .mechanism:before{position:absolute;content:'';left:0;top:53%;width:86%;height:55%;background:radial-gradient(ellipse at 68% 65%,#ff934340,transparent 54%),radial-gradient(ellipse at 28% 56%,#395aff75,transparent 53%);rotate:3deg;filter:blur(1cqw)}
+[data-theme=dark] .lamp{position:absolute;pointer-events:none;z-index:2;inset:0;background:
+  radial-gradient(ellipse 12% 4% at 39.5% 14.5%,#ffeabfcc,#ffbc5d66 46%,transparent 97%),
+  radial-gradient(ellipse 18% 31% at 40% 32%,#fbae4ea1,#eb8c3348 61%,transparent 98%),
+  radial-gradient(ellipse 16% 26% at 56% 33%,#ffd79d77,transparent 97%),
+  radial-gradient(ellipse 12% 27% at 24% 33%,#2f75ff88,transparent 99%);mix-blend-mode:screen}
+[data-theme=dark] .lamp:before{position:absolute;content:'';left:34.5%;top:13.8%;width:10.2%;height:1.24%;rotate:3.6deg;border-radius:50px;background:#fff6ce;box-shadow:0 0 .52cqw .23cqw #ffd97e,0 0 1.37cqw .37cqw #ffb524,0 1.33cqw 3cqw 1cqw #ffaa1480}
+[data-theme=dark] .lamp:after{position:absolute;content:'';left:24%;top:14.4%;width:31%;height:38%;background:linear-gradient(#ffcf857e,#ffb44e08);clip-path:polygon(33% 0,66% 1.6%,99% 93%,1% 93%);filter:blur(.63cqw);mask-image:radial-gradient(ellipse at center top,#000,transparent 65%)}
+[data-theme=dark] .key:after{box-shadow:0 .1cqw 1cqw .2cqw #ffbc5773,inset 0 0 .55cqw #ffd49196}
+[data-theme=dark] .key.agents:after{box-shadow:0 .1cqw 1.5cqw .25cqw #165bff,inset 0 0 .59cqw #6adcff}
+[data-theme=dark] .led{background:#cbf6ff;box-shadow:0 0 .65cqw .28cqw #00c8ff,0 0 2cqw .6cqw #2842ff}
+[data-theme=dark] .rotor{opacity:.42}
+[data-theme=dark] .rotor i{animation:shaft 14s linear infinite}
+[data-theme=dark] .strip .waves{animation:feedPaper 7s var(--ease) infinite}
+@keyframes feedPaper{0%,15%{translate:0 0}35%,55%{translate:0 -46%}80%,100%{translate:0 -100%}}
+[data-theme=dark] .step:hover{background:#ffffff16}
+[data-theme=dark] .storyRow[data-print]:not(:first-of-type){background:#101e26}
+[data-theme=dark] .storyRow[data-print=payments]:not(:first-of-type){background:#241e20}
+[data-theme=dark] .storyRow[data-print=vpn]:not(:first-of-type){background:#142333}
+[data-theme=dark] :is(.sheet,.dispatch figure,.skip){--ink:#0b1019;--blue:#1148b3;--line:#1017243b;color-scheme:light;color:var(--ink)}
+[data-theme=dark] .sheet .brand-gen img{filter:none}
+[data-theme=dark] .sheet .brand-gitam{color:#07564c}
+[data-theme=dark] :is(.split,.articleBody,.next) .eyebrow{color:var(--muted)}
+[data-theme=dark] .sheet::backdrop{background:#060913a3}
+@media(prefers-reduced-motion:reduce){
+ [data-theme=dark] :is(.rotor i,.strip .waves){animation:none}
+}
